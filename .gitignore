@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+now_playing.txt
+release-stage/
+*.pdb
+*.lib
+*.zip
+.DS_Store
+Thumbs.db
